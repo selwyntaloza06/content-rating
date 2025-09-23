@@ -12,6 +12,11 @@ class ContentRating extends Component {
           likes: prevState + 1,
         }));
       },
+      handleDislike: () => {
+        this.setState((prevState) => ({
+          dislikes: prevState + 1,
+        }));
+      },
     };
   }
   render() {
