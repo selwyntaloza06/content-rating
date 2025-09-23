@@ -9,12 +9,12 @@ class ContentRating extends Component {
       dislikes: 0,
       handleLikes: () => {
         this.setState((prevState) => ({
-          likes: prevState + 1,
+          likes: prevState.likes + 1,
         }));
       },
       handleDislike: () => {
         this.setState((prevState) => ({
-          dislikes: prevState + 1,
+          dislikes: prevState.dislikes + 1,
         }));
       },
     };
@@ -24,6 +24,11 @@ class ContentRating extends Component {
       <>
         <div className="content-rating">
           <p>Smile b4 you Open :)</p>
+          <div className="rating-button">
+            <button className="like-button" onClick={this.state.handleLikes}>
+              Like ({this.state.likes})
+            </button>
+          </div>
         </div>
       </>
     );
