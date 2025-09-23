@@ -22,7 +22,9 @@ class ContentRating extends Component {
   render() {
     return (
       <>
-        <h1>Text Content Rating</h1>
+        <div className="content-rating">
+          <p>Smile b4 you Open :)</p>
+        </div>
       </>
     );
   }
